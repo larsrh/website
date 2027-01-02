@@ -430,3 +430,18 @@
   extra:
     - link: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5462558"
       text: "SSRN"
+- title: "A money view of offline payment functionality"
+  id: "money-view-offline"
+  authors: ["lars"]
+  year: 2026
+  in: "The Journal of Financial Market Infrastructures"
+  doi: "10.21314/JFMI.2026.009"
+  abstract: |
+    Central banks’ work on CBDC often includes offline payment functionality, where individuals and merchants can conduct transactions without online connectivity. This is comparable to cash: a bearer instrument that is a liability of the central bank. Therefore, the impact of offline CBDC on balance sheets is well-understood.
+
+    Lately, there have been proposals to equip other types of payment systems with offline functionality, for example IPS. This would involve commercial banks and private money. Now, the situation is not as clear any more: Would each bank issue their own offline “digital cash”? Would the resulting liabilities be fungible?
+
+    Here, we look at different possible models and take an opinionated view how a practical offline-capable IPS should look like.
+  extra:
+    - link: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5466526"
+      text: "SSRN"
